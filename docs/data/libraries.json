@@ -1,8 +1,8 @@
 {
   "generated_from": "export.json",
   "data_year": 2026,
-  "last_updated": "2026-12-01 06:07:04",
-  "downloaded_at": "2026-12-02T01:43:07.806049+00:00",
+  "last_updated": "2026-12-03 06:27:04",
+  "downloaded_at": "2026-12-03T06:39:46.318659+00:00",
   "libraries": [
     {
       "id": "biblioteca248723228",
@@ -2937,7 +2937,7 @@
             "saturday": [],
             "sunday": []
           },
-          "observations": "L'horari d'estiu comença el dia: 01 de juliol Observacions de l'horari: Horari d'estiu del 1 de juliol al 31 de juliol. La Biblioteca Pomar romandrà tancada per vacances d'estiu del 1 d'agost al 1 de setembre A les Biblioteques de Barcelona (Barcelona ciutat), les afectacions es poden produir qualsevol dia de la setmana. A la resta de biblioteques de la Xarxa de Biblioteques Municipals (XBM), les incidències es poden produir els divendres i/o dissabtes. Podeu consultar la notícia a través del següent enllaç.",
+          "observations": "L'horari d'estiu comença el dia: 01 de juliol Observacions de l'horari: HORARI NADAL 2026 Dijous 24 de desembre: 09.30 a 13.00h La Biblioteca Pomar romandrà tancada del 25 de desembre al 3 de gener (ambdós inclosos) Dilluns 4 de gener : 15.30 a 20.00h Dimarts 5 de gener: 09.30 a 14.30h",
           "closures": [],
           "status": "open_season"
         }
@@ -6363,7 +6363,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 07 de setembre",
+          "observations": "L'horari d'hivern comença el dia: 07 de setembre Observacions de l'horari: Tancat els dies 7, 24, 31 de desembre i 2, 4 i 5 de gener",
           "closures": [],
           "status": "open_season"
         },
@@ -10006,7 +10006,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 01 de setembre Observacions de l'horari:",
+          "observations": "L'horari d'hivern comença el dia: 01 de setembre Observacions de l'horari: AVÍS PONT: Biblioteca tancada dilluns 7 de desembre AVÍS VACANCES: Biblioteca tancada del 24 de desembre al 6 de gener, inclosos",
           "closures": [],
           "status": "open_season"
         },
@@ -10462,7 +10462,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 25 de setembre Observacions de l'horari: Amb motiu de la convocatòria de vaga, els horaris i els serveis de la biblioteca es poden veure afectats. Es recomana contactar prèviament amb la biblioteca, telefònicament o per correu electrònic, per confirmar-ne l’horari d’obertura i la disponibilitat dels serveis. Biblioteca tancada els dies 1 de gener, 6 de gener, 18 d'abril, 21 d'abril, 1 de maig, 9 de juny, 1 de novembre, 6 de desembre, 8 de desembre, 25 de desembre, 26 de desembre.",
+          "observations": "L'horari d'hivern comença el dia: 25 de setembre Observacions de l'horari: Amb motiu de la convocatòria de vaga, els horaris i els serveis de la biblioteca es poden veure afectats. Es recomana contactar prèviament amb la biblioteca, telefònicament o per correu electrònic, per confirmar-ne l’horari d’obertura i la disponibilitat dels serveis. Biblioteca tancada el dia 8 de desembre (La Immaculada); al Nadal, del 25 de desembre al 3 de gener; i el dia 6 de gener (Reis). Durant el periode de Nadal, la bústia de retorn també estarà tancada. Els dies 24 de desembre i 5 de gener, la biblioteca obrirà en horari de matí, de 9:30 a 13:30 h.",
           "closures": [],
           "status": "open_season"
         },
@@ -11060,7 +11060,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 25 de setembre Observacions de l'horari: Amb motiu de la convocatòria de vaga, els horaris i els serveis de la biblioteca es poden veure afectats. Es recomana contactar prèviament amb la biblioteca, telefònicament o per correu electrònic, per confirmar-ne l’horari d’obertura i la disponibilitat dels serveis. La biblioteca romandrà tancada els següents dies festius: - 1 de gener (Cap d'Any) - 6 de gener (Reis) - Del 18 (Divendres Sant) al 21 d'abril (Pasqua Florida) - 1 de maig (Festa del Treball) - 9 de juny (Pasqua Granada) - 23 de juny (Festiu CBB) - 12 d'octubre (Festa Nacional d'Espanya) - 1 de novembre (Tots Sants) - 6 de desembre (Dia de la Constitució) - 7 de desembre (Festiu CBB) - 8 de desembre (La Immaculada) - 25 de desembre (Nadal) - 26 de desembre (Sant Esteve) Horari de Nadal (del 24 de desembre de 2025 al 7 de gener de 2026) Biblioteca tancada: 25 i 26 de desembre de 2025 i 1 i 6 de gener de 2026. Dimecres 24 i 31 de desembre de 2025 i dilluns 5 de gener de 2026 l'horari d'obertura serà de 9.30 a 13.30 h. Horari de la sala d'estudi: - De dilluns a dijous de 20:30h. a 0:00h.",
+          "observations": "L'horari d'hivern comença el dia: 25 de setembre Observacions de l'horari: Amb motiu de la convocatòria de vaga, els horaris i els serveis de la biblioteca es poden veure afectats. Es recomana contactar prèviament amb la biblioteca, telefònicament o per correu electrònic, per confirmar-ne l’horari d’obertura i la disponibilitat dels serveis. La biblioteca romandrà tancada els següents dies festius: - 1 de gener (Cap d'Any) - 6 de gener (Reis) - Del 18 (Divendres Sant) al 21 d'abril (Pasqua Florida) - 1 de maig (Festa del Treball) - 9 de juny (Pasqua Granada) - 23 de juny (Festiu CBB) - 12 d'octubre (Festa Nacional d'Espanya) - 1 de novembre (Tots Sants) - 6 de desembre (Dia de la Constitució) - 8 de desembre (La Immaculada) - 25 de desembre (Nadal) - 26 de desembre (Sant Esteve) Horari de Nadal (del 24 de desembre de 2026 al 7 de gener de 2027) Biblioteca tancada: 25 i 26 de desembre de 2026 i 1 i 6 de gener de 2027. Dijous 24 i 31 de desembre de 2026 i dimarts 5 de gener de 2027 l'horari d'obertura serà de 9.30 a 13.30 h. Horari de la sala d'estudi: - De dilluns a dijous de 20:30h. a 0:00h.",
           "closures": [],
           "status": "open_season"
         },
@@ -11333,7 +11333,7 @@
             "saturday": [],
             "sunday": []
           },
-          "observations": "L'horari d'estiu comença el dia: 15 de juny Observacions de l'horari: La biblioteca romandrà tancada: TOT EL MES D'AGOST 11 de setembre (Diada nacional de Catalunya) La Biblioteca tindrà horaris especials: 10 de setembre, de 9.30 a 13.30h 2027 Tancat 6 de gener 2027 9 de gener 2027 Dissabte 15 de maig 2027 De l’1 d’agost al 31 d’agost 2027 Dilluns 11 d’octubre 2027 Dimarts 7 de desembre 2027 Del dilluns 20 de desembre al divendres 31 de desembre 2027 7 i 8 de gener 2027 15.00 a 20.00h La Biblioteca tindrà horaris especials: 5 de gener, de 9.30 a 13.30h 25 de març, de 9.30 a 13:30h 23 de juny, de 9.30 a 13.30h 10 de setembre, de 9.30 a 13.30h 21 de desembre, de 15 a 20h 24 de desembre, de 9.30 a 13.30h De l’15 de juny al 30 de juliol Totes les tardes de 15.00 a 20.00 excepte els dimarts de 9.30 a 13.30h De l’1 de setembre al 15 de setembre Totes les tardes de 15.00 a 20.00 excepte els dimarts de 9.30 a 13.30h",
+          "observations": "L'horari d'estiu comença el dia: 15 de juny Observacions de l'horari: La biblioteca romandrà tancada: TOT EL MES D'AGOST 11 de setembre (Diada nacional de Catalunya) La Biblioteca tindrà horaris especials: 10 de setembre, de 9.30 a 13.30h 2027 Tancat 2 de gener 2027 6 de gener 2027 9 de gener 2027 Dissabte 15 de maig 2027 De l’1 d’agost al 31 d’agost 2027 Dilluns 11 d’octubre 2027 Dimarts 7 de desembre 2027 Del dissabte 25 de desembre al divendres 31 de desembre 2027 7 i 8 de gener 2027 15.00 a 20.00h La Biblioteca tindrà horaris especials: 5 de gener, de 9.30 a 13.30h 25 de març, de 9.30 a 13:30h 23 de juny, de 9.30 a 13.30h 10 de setembre, de 9.30 a 13.30h 21 de desembre, de 15 a 20h 24 de desembre, de 9.30 a 13.30h De l’15 de juny al 30 de juliol Totes les tardes de 15.00 a 20.00 excepte els dimarts de 9.30 a 13.30h De l’1 de setembre al 15 de setembre Totes les tardes de 15.00 a 20.00 excepte els dimarts de 9.30 a 13.30h",
           "closures": [],
           "status": "open_season"
         }
@@ -12962,7 +12962,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 14 de setembre Observacions de l'horari: Biblioteca tancada els festius següents: 1 de gener (Cap d'Any) 6 de gener (Reis) 3 d'abril (Divendres Sant) 6 d'abril (Pasqua Florida) 1 de maig (Festa del treball) 11 de maig (Sant Anastasi. Festiu local) 25 de maig (Segona Pasqua. Festiu local) 24 de juny (Sant Joan) 11 de setembre (Diada Nacional de Catalunya) 12 d'octubre (El Pilar) 1 de novembre (Tots Sants) 6 de desembre (La Contitució) 8 de desembre (Immaculada) 25 de desembre (Nadal) 26 de desembre (Sant Esteve) Horaris especials: ... dimarts 8 de desembre 2026 TANCADA ... dimecres 24 de desembre 2026 horari matí de 9:30 a 13:00h ... TANCADA del dilluns 28 de desembre'26 al dissabte 2 de gener'27 ... setmana de Reis (6 gener 2027): obrim dll 4, dj 7 i dv 8 per la tarda de 15:30 a 20:00h. Dm 5 horari matí de 9:30 a 13:00h i dss 9 de gener som tancats",
+          "observations": "L'horari d'hivern comença el dia: 14 de setembre Observacions de l'horari: Biblioteca tancada els festius següents: 1 de gener (Cap d'Any) 6 de gener (Reis) 3 d'abril (Divendres Sant) 6 d'abril (Pasqua Florida) 1 de maig (Festa del treball) 11 de maig (Sant Anastasi. Festiu local) 25 de maig (Segona Pasqua. Festiu local) 24 de juny (Sant Joan) 11 de setembre (Diada Nacional de Catalunya) 12 d'octubre (El Pilar) 1 de novembre (Tots Sants) 6 de desembre (La Contitució) 8 de desembre (Immaculada) 25 de desembre (Nadal) 26 de desembre (Sant Esteve) Horaris especials: ... dimarts 8 de desembre 2026 TANCADA ... dimecres 24 de desembre 2026 horari matí de 9:30 a 13:00h ... TANCADA del dilluns 28 de desembre'26 al dissabte 2 de gener'27 ... setmana de Reis (6 gener 2027): obrim dll 4, dj 7 i dv 8 per la tarda de 15:30 a 20:00h. Dm 5 horari matí de 9:30 a 14:00h i dss 9 de gener som tancats",
           "closures": [],
           "status": "open_season"
         },
@@ -13072,7 +13072,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 02 de setembre Observacions de l'horari: Horari Especial Nadal: La biblioteca tancarà els dies 25, 26, 27, 28, 29, 30 i 31 de desembre, i l'1, 2, 6 i 9 de gener. L'horari de la biblioteca els dies 24 de desembre i 5 de gener serà de 9.30 h a 14 h. Biblioteca tancada els dies següents: 11 de setembre (Diada Nacional de Catalunya) 12 de setembre 12 d'octubre (Festa Nacional d'Espanya) 8 de desembre (Immaculada Concepció) Del 21 al 26 de desembre (Nadal) Biblioteca amb horari especial de matí, tarda tancada els dies següents: 31 de desembre de 9:30 h a 13 h Biblioteca amb horari especial de tarda, matí tancada els dies següents: 29 de desembre de 15:30 h a 20 h",
+          "observations": "L'horari d'hivern comença el dia: 02 de setembre Observacions de l'horari: Horari Especial Nadal: La biblioteca tancarà els dies 25, 26, 27, 28, 29, 30 i 31 de desembre, i l'1, 2, 6 i 9 de gener. L'horari de la biblioteca el 24 de desembre serà de 9.30 h a 13 h i el 5 de gener serà de 9.30 h a 14 h. Biblioteca tancada els dies següents: 11 de setembre (Diada Nacional de Catalunya) 12 de setembre 12 d'octubre (Festa Nacional d'Espanya) 8 de desembre (Immaculada Concepció) Del 21 al 26 de desembre (Nadal) Biblioteca amb horari especial de matí, tarda tancada els dies següents: 31 de desembre de 9:30 h a 13 h Biblioteca amb horari especial de tarda, matí tancada els dies següents: 29 de desembre de 15:30 h a 20 h",
           "closures": [],
           "status": "open_season"
         },
@@ -13304,7 +13304,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 15 de setembre Observacions de l'horari: Dies de tancament de la biblioteca dins l'horari d'hivern 2026: del 6 al 8 de desembre i del 25 al 27 de desembre. Dies amb horaris especials dins l'horari d'hivern 2026: dijous 24 de desembre: obert matí de 10 a 14 h. dijous 31 de desembre: obert matí de 10 a 14 h.",
+          "observations": "L'horari d'hivern comença el dia: 15 de setembre Observacions de l'horari: Dies de tancament de la biblioteca dins l'horari d'hivern 2026/2027: del 6 al 8 de desembre de 2026, del 25 al 27 de desembre de 2026, de l'1 al 3 de gener de 2027, 6 de gener de 2027 i 9 de gener de 2027. Dies amb horaris especials dins l'horari d'hivern 2026/2027: 24 de desembre de 2026: obert matí de 10 a 14 h. 29 de desembre de 2026: obert tarda de 15.30 a 20.30 h. 31 de desembre de 2026: obert matí de 10 a 14 h. 5 de gener de 2027: obert matí de 10 a 14 h.",
           "closures": [],
           "status": "open_season"
         },
@@ -17507,7 +17507,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 16 de setembre Observacions de l'horari: La Biblioteca tanca els dies: 24, 25 i 26 de desembre de 2025 31 de desembre i 1 de gener de 2026 5 i 6 de gener de 2026",
+          "observations": "L'horari d'hivern comença el dia: 16 de setembre Observacions de l'horari: La Biblioteca tanca els dies: 7 de desembre del 2026 24 i 31 de desembre de 2025 2 de gener de 2027",
           "closures": [],
           "status": "open_season"
         },
@@ -17551,7 +17551,7 @@
             "saturday": [],
             "sunday": []
           },
-          "observations": "L'horari d'estiu comença el dia: 15 de juny Observacions de l'horari: L'horari d'estiu del 15 de juny al 15 de setembre Tancat per vacances del 10 al 26 d'agost Biblioteques properes obertes: Bib. Puig-reig i Bib. Balsareny",
+          "observations": "L'horari d'estiu comença el dia: 15 de juny Observacions de l'horari: L'horari d'estiu del 15 de juny al 15 de setembre Tancat per vacances del 10 al 26 d'agost",
           "closures": [],
           "status": "open_season"
         }
@@ -22849,7 +22849,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 02 de setembre Observacions de l'horari: Horari d'hivern: del 2 de setembre al 30 de juny. Setmana Santa (2026): del 30 de març al 6 d’abril, ambdós inclosos, i l' 11 d'abril (tancada) Dies amb horari especial (2026): 2 de maig: tancat 11 de maig: tancat 23 de juny: 09.30h a 14.00 h; tarda: tancat 12 de setembre: tancat 24 de desembre: 9.30h a 13.00h; tarda: tancat 2 de gener (2027): tancat 9 de gener (2027): tancat Dies festius (2026) 1 de maig: Dia del Treball 11 de maig: Sant Anastasi 25 de maig: Segona Pàsqua 24 de juny: Sant Joan 11 de setembre: La Diada de Catalunya 12 d'octubre: Dia de l'Hispanitat 8 de desembre: Immaculada Concepció 25 de desembre: Nadal 26 desembre: Sant Esteve 1 de gener (2027): Any Nou 6 de gener (2027): Reis HORARI ESPECIAL NADAL (2026): La biblioteca romandrà tancada del 28 de desembre 2026 al 2 de gener 2027, ambdòs inclosos. Dilluns 4 de gener (2027): 15.30 a 20.00h Dimarts 5 de gener (2027): 09.30 a 13.00h Dimecres 6 de gener (2027): tancat Dijous 7 de gener (2027): 15.30 a 20.00h Divendres 8 de gener (2027): 15.30 a 20.00h Dissabte 9 de gener (2027): tancat",
+          "observations": "L'horari d'hivern comença el dia: 02 de setembre Observacions de l'horari: Horari d'hivern: del 2 de setembre al 30 de juny. Setmana Santa (2026): del 30 de març al 6 d’abril, ambdós inclosos, i l' 11 d'abril (tancada) Dies amb horari especial (2026): 2 de maig: tancat 11 de maig: tancat 23 de juny: 09.30h a 14.00 h; tarda: tancat 12 de setembre: tancat 24 de desembre: 9.30h a 14.00h; tarda: tancat 2 de gener (2027): tancat 5 de gener (2027): 9.30 h a 14.00 h 9 de gener (2027): tancat Dies festius (2026) 1 de maig: Dia del Treball 11 de maig: Sant Anastasi 25 de maig: Segona Pàsqua 24 de juny: Sant Joan 11 de setembre: La Diada de Catalunya 12 d'octubre: Dia de l'Hispanitat 8 de desembre: Immaculada Concepció 25 de desembre: Nadal 26 desembre: Sant Esteve 1 de gener (2027): Any Nou 6 de gener (2027): Reis HORARI ESPECIAL NADAL (2026): La biblioteca romandrà tancada del 28 de desembre 2026 al 2 de gener 2027, ambdòs inclosos. Dilluns 4 de gener (2027): 15.30 a 20.00h Dimarts 5 de gener (2027): 09.30 a 14.00h Dimecres 6 de gener (2027): tancat Dijous 7 de gener (2027): 15.30 a 20.00h Divendres 8 de gener (2027): 15.30 a 20.00h Dissabte 9 de gener (2027): tancat",
           "closures": [],
           "status": "open_season"
         },
@@ -23769,7 +23769,7 @@
             "saturday": [],
             "sunday": []
           },
-          "observations": "L'horari d'estiu comença el dia: 15 de juny Observacions de l'horari: La biblioteca de Bigues i Riells del fai tancarà de l'1 al 29 d'agost per vacances. Amb motiu de la convocatòria de vaga, els horaris i els serveis de les biblioteques de la Xarxa de Biblioteques Municipals es poden veure afectats. Les afectacions es poden produir els divendres i dissabtes. Es recomana consultar prèviament amb la biblioteca per confirmar-ne l’horari d’obertura i la disponibilitat dels serveis telefònicament o per correu electrònic.",
+          "observations": "L'horari d'estiu comença el dia: 15 de juny Observacions de l'horari: La biblioteca de Bigues i Riells del fai tancarà del 2 al 27 d'agost per vacances.",
           "closures": [],
           "status": "open_season"
         }
@@ -24295,7 +24295,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 14 de setembre Observacions de l'horari: Horari d'hivern: del 14 de setembre de 2026 al 20 de juny de 2027 La Biblioteca romandrà tancada els festius oficials i els dies 4 d'abril, 2 de maig, 7 de desembre i 2 de gener. Per festivitat local, dilluns 16 de febrer estarà tancat.",
+          "observations": "L'horari d'hivern comença el dia: 14 de setembre Observacions de l'horari: Horari d'hivern: del 14 de setembre de 2026 al 20 de juny de 2027 La Biblioteca romandrà tancada els festius oficials i els dies 4 d'abril, 2 de maig, 7 de desembre, 24 de desembre, 31 de desembre, 2 de gener i 5 de gener (tarda). Per festivitat local, dilluns 16 de febrer estarà tancat.",
           "closures": [],
           "status": "open_season"
         },
@@ -26082,7 +26082,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 21 de setembre Observacions de l'horari: Setmana Santa: biblioteca TANCADA del 30 de març al 6 d'abril de 2026 Nadal: biblioteca TANCADA (obert només servei de sala d'estudi) del 23 de desembre de 2026 a l'2 de gener de 2027 (ambdós inclosos) Festius locals: 22 de gener biblioteca TANCADA (Sant Vicenç) Pont: 2 de maig biblioteca tancada Horari especial: 23 de juny, biblioteca oberta de 16 a 19h",
+          "observations": "L'horari d'hivern comença el dia: 21 de setembre Observacions de l'horari: Setmana Santa: biblioteca TANCADA del 30 de març al 6 d'abril de 2026 Nadal: biblioteca TANCADA (obert només servei de sala d'estudi) del 23 de desembre de 2026 a l'2 de gener de 2027 (ambdós inclosos). Festius locals: 22 de gener biblioteca TANCADA (Sant Vicenç) Pont: 2 de maig biblioteca tancada Horari especial: 23 de juny, biblioteca oberta de 16 a 19h Horari especial 5 de gener 2027: matí de 10h a 13.45h biblioteca oberta, tarda biblioteca TANCADA (obert només servei de sala d'estudi)",
           "closures": [],
           "status": "open_season"
         },
@@ -26160,7 +26160,7 @@
       "web": "http://www.vacarisses.cat/",
       "seasons": {
         "hivern": {
-          "start_month_day": "01-01",
+          "start_month_day": "08-26",
           "days": {
             "monday": [
               {
@@ -26204,7 +26204,7 @@
             ],
             "sunday": []
           },
-          "observations": "",
+          "observations": "L'horari d'hivern comença el dia: 26 d’agost",
           "closures": [],
           "status": "open_season"
         },
@@ -26252,7 +26252,7 @@
             "saturday": [],
             "sunday": []
           },
-          "observations": "L'horari d'estiu comença el dia: 25 de juny Observacions de l'horari: Tancament: 5 de gener. De l’1 al 6 d’abril . 22 de maig. Del 22 al 24 de juny. 11 de setembre. 12 d’octubre. 1 de novembre. Del 6 al 8 de desembre, 24 i 31 de desembre. Tancament els dissabtes 27 de juny i 4-11-18-25 de juliol Obertura: Divendres matí (26 de juny i 3-10-17-24-31 de juliol) de 9.30 a 13.30h i de 15h a 20h Vacances d'estiu: De l’1 al 25 d'agost (ambdós inclosos)",
+          "observations": "L'horari d'estiu comença el dia: 25 de juny Observacions de l'horari: Tancament: Gener: de l'1 al 3 i 5, 6 Març: del 24 al 29 (ambdós inclosos) Maig: 28 Juny: del 23 al 27 (ambdós inclosos) Juliol: tots els dissabtes (3,10,17,24,31) i obrim tots les divendres de juliol de 9.30 a 13.30 h Agost: Vacances del 2 al 25 (ambdós inclosos) Setembre: 11 Octubre: 12 Novembre: 1 Desembre: del 5 al 8 (ambdós inclosos), del 23 al 26 (ambdós inclosos) i 30, 31",
           "closures": [],
           "status": "open_season"
         }
@@ -26436,7 +26436,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 21 de setembre Observacions de l'horari: La biblioteca TANCA els dies següents: - Dilluns, 12 d'octubre (Festa Nacional d'Espanya) - Dilluns, 7 de desembre - Dimarts, 8 de desembre (La Puríssima) - Divendres, 25 de desembre (Nadal) - Dissabte, 26 de desembre (Sant Esteve) - Divendres, 1 de gener (Any Nou) - Dilluns, 5 de gener (Vigília de Reis) - Dimarts, 6 de gener (Reis) - Divendres, 3 d'abril (Divendres Sant) - Dissabte, 4 d'abril (Dissabte Sant) - Dilluns, 6 d'abril (Dilluns de Pasqua) - Divendres, 1 de maig (Dia del Treball) - Dissabte, 2 de maig - Dilluns, 25 de maig (Festa local) La biblioteca fa horaris especials (de 9:00 h a 13:30 h) els dies següents: - NADAL: 24 i 31 de desembre",
+          "observations": "L'horari d'hivern comença el dia: 21 de setembre Observacions de l'horari: La biblioteca TANCA els dies següents: - Dilluns, 12 d'octubre (Festa Nacional d'Espanya) - Dilluns, 7 de desembre - Dimarts, 8 de desembre (La Puríssima) - Divendres, 25 de desembre (Nadal) - Dissabte, 26 de desembre (Sant Esteve) - Divendres, 1 de gener (Any Nou) - Dilluns, 5 de gener (Vigília de Reis) - Dimarts, 6 de gener (Reis) - Divendres, 3 d'abril (Divendres Sant) - Dissabte, 4 d'abril (Dissabte Sant) - Dilluns, 6 d'abril (Dilluns de Pasqua) - Divendres, 1 de maig (Dia del Treball) - Dissabte, 2 de maig - Dilluns, 25 de maig (Festa local) La biblioteca fa horaris especials (de 9:00 h a 18:00 h) els dies següents: - NADAL: 24 i 31 de desembre",
           "closures": [],
           "status": "open_season"
         },
@@ -26676,7 +26676,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 14 de setembre",
+          "observations": "L'horari d'hivern comença el dia: 14 de setembre Observacions de l'horari: festius tancat: dimarts 8 de desembre horari de Nadal: TANCAT el 24, 25, 26, 27 i 31 de desembre 2026; 1, 2, 3 i 6 de gener 2027 La resta de dies horari habitual excepte dimarts 5 de gener de 2027: horari de 10 a 14 hores",
           "closures": [],
           "status": "open_season"
         },
