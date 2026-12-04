@@ -1,8 +1,8 @@
 {
   "generated_from": "export.json",
   "data_year": 2026,
-  "last_updated": "2026-12-03 06:27:04",
-  "downloaded_at": "2026-12-03T06:39:46.318659+00:00",
+  "last_updated": "2026-12-04 06:37:04",
+  "downloaded_at": "2026-12-04T14:31:23.403030+00:00",
   "libraries": [
     {
       "id": "biblioteca248723228",
@@ -1619,9 +1619,9 @@
       "postal_code": "",
       "lat": 41.3435609,
       "lng": 1.70138,
-      "phone": "XXX XXX XXX",
+      "phone": "938 920 220",
       "email": "b.vilafranca.jrj@diba.cat",
-      "web": "https://www.vilafranca.cat/",
+      "web": "https://biblioteques.vilafranca.cat/",
       "seasons": {
         "hivern": {
           "start_month_day": "01-01",
@@ -10580,7 +10580,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 22 de setembre Observacions de l'horari: Tancat: 7 desembre 24 desembre 31 desembre 4 i 5 de gener",
+          "observations": "L'horari d'hivern comença el dia: 22 de setembre Observacions de l'horari: Tancat: 3, 4 i 5 de desembre 7 desembre 24 desembre 31 desembre 4 i 5 de gener",
           "closures": [],
           "status": "open_season"
         },
@@ -11187,7 +11187,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 15 de setembre Observacions de l'horari: 2026 La Biblioteca romandrà tancada: 7 i 8 de desembre: Inmaculada 25 i 26 de desembre: Nadal i Sant Esteve La Biblioteca tindrà horaris especials: Nadal 2026 24 de desembre: de 09.30 a 13.30 h 31 de desembre: de 09.30 a 13.30 h",
+          "observations": "L'horari d'hivern comença el dia: 15 de setembre Observacions de l'horari: 2026 La Biblioteca romandrà tancada: 7 i 8 de desembre: Inmaculada 25 i 26 de desembre: Nadal i Sant Esteve La Biblioteca tindrà horaris especials: Nadal 2026 24 de desembre: de 09.30 a 13.30 h 31 de desembre: de 09.30 a 13.30 h 2027 Horari especial 9.30 a 13.30h Dimecres 5 de gener 2027 Dijous 25 de març 2027 Divendres 24 de desembre 2027 Divendres 31 de desembre 2027 Tancat: Dissabte 2 de gener 2027 Dissabte 9 de gener 2027 Dissabte 27 de març 2027 Dissabte 15 de maig 2027 Dissabte 25 de setembre 2027 Dilluns 11 d’octubre 2027 Dimarts 7 de desembre 2027",
           "closures": [],
           "status": "open_season"
         },
@@ -11227,7 +11227,7 @@
             "saturday": [],
             "sunday": []
           },
-          "observations": "L'horari d'estiu comença el dia: 15 de juny Observacions de l'horari: 2027 Horari especial 9.30 a 13.30h Dimecres 5 de gener 2027 Dijous 25 de març 2027 Dimecres 23 de juny 2027 Divendres 10 de setembre 2027 Divendres 24 de desembre 2027 Divendres 31 de desembre 2027 Tancat: Dissabte 2 de gener 2027 Dissabte 9 de gener 2027 Dissabte 27 de març 2027 Dissabte 15 de maig 2027 Dissabte 25 de setembre 2027 Dilluns 11 d’octubre 2027 Dimarts 7 de desembre 2027 Del 15 de juny al 30 de juliol Totes les tardes de 15.00 a 20.30 excepte els dijous de 9.30 a 13.30h De l’1 d’agost al 31 d’agost De dilluns a dijous de 15.00 a 20.30 i divendres de 9.30 a 13.30h De l’1 de setembre al 15 de setembre Totes les tardes de 15.00 a 20.30 excepte els dijous de 9.30 a 13.30h",
+          "observations": "L'horari d'estiu comença el dia: 15 de juny Observacions de l'horari: Del 15 de juny al 30 de juliol Totes les tardes de 15.00 a 20.30 excepte els dijous de 9.30 a 13.30h De l’1 d’agost al 31 d’agost De dilluns a dijous de 15.00 a 20.30 i divendres de 9.30 a 13.30h De l’1 de setembre al 15 de setembre Totes les tardes de 15.00 a 20.30 excepte els dijous de 9.30 a 13.30h 2027 Horari especial 9.30 a 13.30h Dimecres 23 de juny 2027 Divendres 10 de setembre 2027",
           "closures": [],
           "status": "open_season"
         }
@@ -12507,7 +12507,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 11 de setembre Observacions de l'horari: Festius hivern 2026 A més de les festes oficials, la biblioteca estarà tancada: -Dimecres 11 de novembre -Dijous 24 de desembre -Dijous 31 de desembre -Dissabte 2 de gener",
+          "observations": "L'horari d'hivern comença el dia: 11 de setembre Observacions de l'horari: Festius hivern 2026 A més de les festes oficials, la biblioteca estarà tancada: -Dimecres 11 de novembre -Dilluns 7 de desembre -Dijous 24 de desembre -Dijous 31 de desembre -Dissabte 2 de gener",
           "closures": [],
           "status": "open_season"
         },
@@ -17766,7 +17766,7 @@
             "saturday": [],
             "sunday": []
           },
-          "observations": "L'horari d'estiu comença el dia: 24 de juny Observacions de l'horari: Dimecres i divendres de 9 a 14 h. Tardes de dilluns a dijous de 15.30 a 20.30 h. Divendres tarda i dissabte tancat. Durant el 2026 la Biblioteca tancarà els següents dies: Nadal 2025-2026 Tancat del 24 de desembre fins al dia 6 de gener. Festius: 25 i 26 de desembre, 1 i 6 de gener. Setmana Santa De l'1 al 6 d'abril tancat. Maig Divendres 1 i dissabte 2 de maig tancat. Dilluns 25 de maig tancat (festa local). Juny Dimecres 24 de juny tancat. Tancat per vacances Del dia 1 d'agost al dia 6 de setembre. Setembre Divendres 11 i dissabte 12 de setembre tancat. Octubre Dilluns 12 d'octubre tancat. Desembre Dilluns 7 i dimarts 8 de desembre tancat. Del 24 al 31 de desembre tancat.",
+          "observations": "L'horari d'estiu comença el dia: 24 de juny Observacions de l'horari: Dimecres i divendres de 9 a 14 h. Tardes de dilluns a dijous de 15.30 a 20.30 h. Divendres tarda i dissabte tancat. Durant el 2026 la Biblioteca tancarà els següents dies: Nadal 2025-2026 Tancat del 24 de desembre fins al dia 6 de gener. Festius: 25 i 26 de desembre, 1 i 6 de gener. Setmana Santa De l'1 al 6 d'abril tancat. Maig Divendres 1 i dissabte 2 de maig tancat. Dilluns 25 de maig tancat (festa local). Juny Dimecres 24 de juny tancat. Tancat per vacances Del dia 1 d'agost al dia 6 de setembre. Setembre Divendres 11 i dissabte 12 de setembre tancat. Octubre Dilluns 12 d'octubre tancat. Desembre Divendres 4, dilluns 7 i dimarts 8 de desembre tancat. Nadal 2026-2027 Tancat del 24 de desembre fins al dia 6 de gener. Festius: 25 i 26 de desembre, 1 i 6 de gener.",
           "closures": [],
           "status": "open_season"
         }
@@ -18108,7 +18108,7 @@
             "saturday": [],
             "sunday": []
           },
-          "observations": "L'horari d'estiu comença el dia: 01 de juny Observacions de l'horari: TANCAT PER VACANCES DEL 30 DE JULIOL AL 31 D'AGOST",
+          "observations": "L'horari d'estiu comença el dia: 01 de juny Observacions de l'horari: TANCAT DISSABTE 5 I DILLUNS 7 DE DESEMBRE",
           "closures": [],
           "status": "open_season"
         }
@@ -24962,7 +24962,7 @@
             ],
             "sunday": []
           },
-          "observations": "Observacions de l'horari: Fem el canvi d'horari a partir del 15 de setembre.",
+          "observations": "Observacions de l'horari: Fem el canvi d'horari a partir del 15 de setembre. Vacances de Nadal: del 24 de desembre a l'1 de gener de 2027.",
           "closures": [],
           "status": "open_season"
         },
@@ -25010,7 +25010,7 @@
             "saturday": [],
             "sunday": []
           },
-          "observations": "Observacions de l'horari: Fem el canvi d'horari a partir del 15 de juny. Tanquem els següents dies: dimarts 23 de juny. setmana del 10 al 16 d'agost",
+          "observations": "Observacions de l'horari: Fem el canvi d'horari a partir del 15 de juny.",
           "closures": [],
           "status": "open_season"
         }
