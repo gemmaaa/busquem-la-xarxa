@@ -1,8 +1,8 @@
 {
   "generated_from": "export.json",
   "data_year": 2026,
-  "last_updated": "2026-12-21 05:47:04",
-  "downloaded_at": "2026-12-21T14:39:15.691509+00:00",
+  "last_updated": "2026-12-22 05:57:05",
+  "downloaded_at": "2026-12-22T13:43:14.789449+00:00",
   "libraries": [
     {
       "id": "biblioteca248723228",
@@ -1680,7 +1680,7 @@
             ],
             "sunday": []
           },
-          "observations": "Observacions de l'horari: De l'1 de gener al 23 de juny (ambdós inclosos) i del 14 de setembre al 31 de desembre (ambdós inclosos). Durant el període d'hivern, la biblioteca tancarà els següents dies: 1 i 2 de gener 6 de gener del 3 al 6 d'abril (ambdós inclosos) 1 i 2 de maig 1 de novembre 7 i 8 de desembre 24, 25 i 26 de desembre 31 de desembre Horari especial: només matí 5 de gener (10 a 13.30h) 2 d'abril (9.30 a 14 h) 23 de juny (9.30 a 14 h)",
+          "observations": "Observacions de l'horari: De l'1 de gener al 23 de juny (ambdós inclosos) i del 14 de setembre al 31 de desembre (ambdós inclosos). Durant el període d'hivern, la biblioteca tancarà els següents dies: 1 i 2 de gener 6 de gener del 3 al 6 d'abril (ambdós inclosos) 1 i 2 de maig 1 de novembre 7 i 8 de desembre 24, 25 i 26 de desembre 31 de desembre Horari especial: només matí 5 de gener (9.30 a 14h) 2 d'abril (9.30 a 14 h) 23 de juny (9.30 a 14 h)",
           "closures": [],
           "status": "open_season"
         },
@@ -5203,7 +5203,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 24 de setembre Observacions de l'horari: Amb motiu de la convocatòria de vaga, els horaris i els serveis de la biblioteca es poden veure afectats. Es recomana contactar prèviament amb la biblioteca, telefònicament o per correu electrònic, per confirmar-ne l’horari d’obertura i la disponibilitat dels serveis. La biblioteca romandrà tancada els següents dies festius: 1 de gener (Any Nou) 6 de gener (Reis) 3 d'abril (Divendres Sant) 6 d'abril (Dilluns Pasua Florida) 1 de maig (Festa del Treball) 25 de maig (Pasqua Granada) 12 d'octubre (Festa Nacional d'Espanya) 8 de desembre (La Immaculada) 25 de desembre (Nadal) 26 de desembre (Sant Esteve) 6 de desembre (Constitució) 24 de desembre oberta de 9:30 a 13:30 h, tancada a la tarda. 31 de desembre oberta de 9:30 a 13:30 h, tancada a la tarda. * La Biblioteca romandrà tancada del 3 al 6 d’abril, ambdós inclosos (Setmana Santa). La bústia de retorn estarà fora de servei en aquests període. Horari de la sala d'estudi: De dilluns a dijous de 20:00 h a 23:30 h.",
+          "observations": "L'horari d'hivern comença el dia: 24 de setembre Observacions de l'horari: Amb motiu de la convocatòria de vaga, els horaris i els serveis de la biblioteca es poden veure afectats. Es recomana contactar prèviament amb la biblioteca, telefònicament o per correu electrònic, per confirmar-ne l’horari d’obertura i la disponibilitat dels serveis. La biblioteca romandrà tancada els següents dies festius: 1 de gener (Any Nou) 2 de gener 6 de gener (Reis) 3 d'abril (Divendres Sant) 6 d'abril (Dilluns Pasua Florida) 1 de maig (Festa del Treball) 25 de maig (Pasqua Granada) 12 d'octubre (Festa Nacional d'Espanya) 8 de desembre (La Immaculada) 25 de desembre (Nadal) 26 de desembre (Sant Esteve) 6 de desembre (Constitució) 24 de desembre oberta de 9:30 a 13:30 h, tancada a la tarda. 31 de desembre oberta de 9:30 a 13:30 h, tancada a la tarda. * La Biblioteca romandrà tancada del 3 al 6 d’abril, ambdós inclosos (Setmana Santa). La bústia de retorn estarà fora de servei en aquests període. Horari de la sala d'estudi: De dilluns a dijous de 20:00 h a 23:30 h.",
           "closures": [],
           "status": "open_season"
         },
@@ -7089,7 +7089,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 01 d’octubre Observacions de l'horari: La biblioteca estarà tancada les festes laborals que marca el calendari oficial per a l'any 2026 a Catalunya i els dies següents: Dimarts 6 de gener, tancat. SETMANA SANTA: Del 3 al 6 d'abril, ambdós inclosos. De l'1 al 3 de maig. Dilluns 25 de maig. SANT JOAN: 24 de juny. VACANCES D'ESTIU: Del 3 al 21 d'agost. Canvis d'horari: Dilluns 5 de gener, horari de matí. Dimarts 23 de juny, horari de matí.",
+          "observations": "L'horari d'hivern comença el dia: 01 d’octubre Observacions de l'horari: La biblioteca estarà tancada les festes laborals que marca el calendari oficial per a l'any 2026 a Catalunya i els dies següents: Dimarts 6 de gener, tancat. SETMANA SANTA: Del 3 al 6 d'abril, ambdós inclosos. De l'1 al 3 de maig. Dilluns 25 de maig. SANT JOAN: 24 de juny. VACANCES D'ESTIU: Del 3 al 21 d'agost. VACANCES DE NADAL: Del 25 de desembre de 2026 al dia 3 de gener de 2027. Canvis d'horari: Dilluns 5 de gener de 2026, horari de matí. Dimarts 23 de juny, horari de matí. Dijous 24 de desembre de 2026 i dimarts 5 de gener de 2027, horari de matí.",
           "closures": [],
           "status": "open_season"
         },
@@ -11727,7 +11727,7 @@
       "web": "https://www.sant-adria.net/cat/home.php",
       "seasons": {
         "hivern": {
-          "start_month_day": "09-14",
+          "start_month_day": "09-12",
           "days": {
             "monday": [
               {
@@ -11775,12 +11775,12 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 14 de setembre Observacions de l'horari: ATENCIÓ! La Biblioteca Font de la Mina romandrà tancada els festius oficials i els dies d'hivern 2026: 1 de gener (Cap d'any), 5 de gener (Horari de matí: de 9h a 14h), 6 de gener (Reis) i 17 de gener 3 d'abril (Divendres Sant), 4 d'abril (Pont) i 6 d’abril (Dilluns de Pasqua) 1 de maig (Dia del Treball) 2 de maig (Pont) 25 de maig (Festiu Local) 12 d’octubre (Festa Nacional d'Espanya) 1 de novembre (Tots sants) 6 de desembre (Dia de la Constitució), 7 desembre (Pont) i 8 de desembre (La Immaculada) 24 de desembre (Horari de matí: de 9h a 14h) 25 de desembre (Nadal) i 26 de desembre (Sant Esteve) 31 de desembre (Horari de matí: de 9h a 14h) Els dies 24 i 31 de desembre i 5 de gener (2027) la biblioteca restarà oberta en horari de matí: de 9h a 14h.",
+          "observations": "L'horari d'hivern comença el dia: 12 de setembre Observacions de l'horari: ATENCIÓ! La Biblioteca Font de la Mina romandrà tancada els festius oficials i els dies d'hivern de 2027: 1 de gener (Cap d'any) i 2 de gener (Pont) 5 de gener (Horari de matí: de 9h a 14h) i 6 de gener (Reis) 26 de març (Divendres Sant), 27 de març (Pont) i 29 de març (Dilluns de Pasqua) 1 de maig (Dia del Treball) i 17 de maig (Festiu Local) 12 d’octubre (Festa Nacional d'Espanya) 1 de novembre (Tots sants) 6 de desembre (Dia de la Constitució), 7 desembre (Pont) i 8 de desembre (La Immaculada) 24 de desembre (Horari de matí: de 9h a 14h) 25 de desembre (Nadal) i 26 de desembre (Sant Esteve) 31 de desembre (Horari de matí: de 9h a 14h) Els dies 24 i 31 de desembre (2027) i 5 de gener (2028) la biblioteca restarà oberta en horari de matí: de 9h a 14h.",
           "closures": [],
           "status": "open_season"
         },
         "estiu": {
-          "start_month_day": "06-22",
+          "start_month_day": "06-21",
           "days": {
             "monday": [
               {
@@ -11823,7 +11823,7 @@
             "saturday": [],
             "sunday": []
           },
-          "observations": "L'horari d'estiu comença el dia: 22 de juny Observacions de l'horari: Horari d'estiu: del 22 de juny al 13 de setembre. ATENCIÓ! La Biblioteca Font de la Mina romandrà tancada els festius oficials i els dies d'estiu 2026: 23 de juny (Horari de matí: de 9h a 14h) 24 de juny ,Sant Joan 15 d'agost (L'Assumpció) 7 de setembre 8 de setembre (Festiu Local: Festa Major de Sant Adrià de Besòs) 11 de setembre (Diada Nacional de Catalunya) Vacances 2026 - Biblioteca tancada : del 17 d'agost fins el 8 de setembre (ambdós inclosos). La bústia de retorn de préstecs també restarà tancada durant aquest període. Horaris durant la convocatòria de vaga Amb motiu de la convocatòria de vaga, els horaris i els serveis de les biblioteques de la Xarxa de Biblioteques Municipals es poden veure afectats. Les incidències es poden produir principalment els divendres i dissabtes. Es recomana consultar prèviament amb la biblioteca de referència per confirmar-ne l’horari d’obertura i la disponibilitat dels serveis telefònicament o per correu electrònic. Les afectacions a les Biblioteques de Barcelona (Barcelona ciutat) es poden produir qualsevol dia de la setmana. Podeu consultar les dades de contacte aquí: Busca una biblioteca. Recordeu que podeu accedir als serveis digitals de la Xarxa de Biblioteques Municipals i al préstec de continguts digitals a través de Biblio Digital. Disculpeu les molèsties que aquesta situació pugui ocasionar.",
+          "observations": "L'horari d'estiu comença el dia: 21 de juny Observacions de l'horari: ATENCIÓ! La Biblioteca Font de la Mina romandrà tancada els festius oficials i els dies d'estiu de 2027: 23 de juny (Horari de matí: de 9h a 14h) i 24 de juny (Sant Joan) 7 de setembre (Pont) i 8 de setembre (Festiu Local: Festa Major de Sant Adrià de Besòs) 11 de setembre (Diada Nacional de Catalunya) Vacances d'Estiu 2027 - Biblioteca tancada : del 26 de juliol fins el 15 d'agost (ambdós inclosos). La bústia de retorn de préstecs també restarà tancada durant aquest període. Horaris durant la convocatòria de vaga Amb motiu de la convocatòria de vaga, els horaris i els serveis de les biblioteques de la Xarxa de Biblioteques Municipals es poden veure afectats. Les incidències es poden produir principalment els divendres i dissabtes. Es recomana consultar prèviament amb la biblioteca de referència per confirmar-ne l’horari d’obertura i la disponibilitat dels serveis telefònicament o per correu electrònic. Les afectacions a les Biblioteques de Barcelona (Barcelona ciutat) es poden produir qualsevol dia de la setmana. Podeu consultar les dades de contacte aquí: Busca una biblioteca. Recordeu que podeu accedir als serveis digitals de la Xarxa de Biblioteques Municipals i al préstec de continguts digitals a través de Biblio Digital. Disculpeu les molèsties que aquesta situació pugui ocasionar.",
           "closures": [],
           "status": "open_season"
         }
@@ -12553,7 +12553,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 11 de setembre Observacions de l'horari: Festius hivern 2026 A més de les festes oficials, la biblioteca estarà tancada: -Dimecres 11 de novembre -Dilluns 7 de desembre -Dijous 24 de desembre -Dijous 31 de desembre -Dissabte 2 de gener",
+          "observations": "L'horari d'hivern comença el dia: 11 de setembre Observacions de l'horari: Festius hivern 2026 A més de les festes oficials, la biblioteca estarà tancada: -Dimecres 11 de novembre -Dilluns 7 de desembre -Dijous 24 de desembre -Dijous 31 de desembre -Dissabte 2 de gener 2027 -Dimarts 5 de gener 2027",
           "closures": [],
           "status": "open_season"
         },
@@ -17203,7 +17203,7 @@
             ],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 14 de setembre Observacions de l'horari: Tancat: 5 de gener Del 3 de març al 6 de març. 1 de maig Del 4 al 6 de juny. Tancat per festa local. 12 d'octubre 8 de desembre Del 24 de desembre al 26 de desembre Del 30 de desembre al 2 de gener 2027 Horaris especials 2 de març. Obert de 9.30h a 13.30h. Tarda tancat. 3 de juny. Obert de 9.30h a 13.30h. Tarda tancat.",
+          "observations": "L'horari d'hivern comença el dia: 14 de setembre Observacions de l'horari: Tancat: Del 3 de març al 6 de març. 1 de maig Del 4 al 6 de juny. Tancat per festa local. 12 d'octubre 8 de desembre Del 24 de desembre al 26 de desembre Del 30 de desembre al 2 de gener 2027 Horaris especials 2 de març. Obert de 9.30h a 13.30h. Tarda tancat. 3 de juny. Obert de 9.30h a 13.30h. Tarda tancat. 5 de gener. Obert de 9.30h a 13.30h. Tarda tancat",
           "closures": [],
           "status": "open_season"
         },
@@ -23061,7 +23061,7 @@
       "postal_code": "",
       "lat": 41.389902,
       "lng": 1.934666,
-      "phone": "936 831 365",
+      "phone": "936 831 365 - 677 502 255",
       "email": "b.vallirana.jmlp@diba.cat",
       "web": "",
       "seasons": {
@@ -23098,20 +23098,15 @@
                 "to": "20:00"
               }
             ],
-            "saturday": [
-              {
-                "from": "09:30",
-                "to": "13:30"
-              }
-            ],
+            "saturday": [],
             "sunday": []
           },
-          "observations": "L'horari d'hivern comença el dia: 07 de setembre Observacions de l'horari: HIVERN 2026 Tanquem: 20 de gener - Sant Sebastià (festa local) Del 02 al 06 d'abril - Setmana Santa 1 de maig - Dia del treball 11 i 12 de setembre - Diada nacional de Catalunya 21 de setembre - Sant Mateu (festa local) Del 10 al 12 d'octubre Del 5 al 8 de desembre - Pont de la Puríssima 24, 25 i 26 de desembre - Festes de Nadal 31 de desembre - Revetlla de Cap d'any",
+          "observations": "L'horari d'hivern comença el dia: 07 de setembre Observacions de l'horari: HIVERN 2027 Tanquem: Del 02 al 06 - Festes d'Any Nou i Reis 20 de gener - Sant Sebastià (festa local) Del 22 al 29 de març - Setmana Santa 20 i 21 de setembre - Sant Mateu (festa local) 11 al 12 d'octubre Del 6 al 8 de desembre - Pont de la Puríssima Del 24 al 31 de desembre - Festes de Nadal i Cap d'Any",
           "closures": [],
           "status": "open_season"
         },
         "estiu": {
-          "start_month_day": "06-25",
+          "start_month_day": "06-21",
           "days": {
             "monday": [
               {
@@ -23146,7 +23141,7 @@
             "saturday": [],
             "sunday": []
           },
-          "observations": "L'horari d'estiu comença el dia: 25 de juny Observacions de l'horari: ESTIU 2026 Tanquem: 22, 23 i 24 de juny - Sant Joan Del 10 al 23 d'agost - Vacances d'estiu 11 i 12 de setembre - Diada Nacional de Catalunya",
+          "observations": "L'horari d'estiu comença el dia: 21 de juny Observacions de l'horari: ESTIU 2027 Tanquem: 23, 24 i 25 de juny - Sant Joan Del 02 al 27 d'agost - Vacances d'estiu",
           "closures": [],
           "status": "open_season"
         }
